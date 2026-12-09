@@ -53,7 +53,6 @@ python3 -B tools/c36_fon11_pinned_ring_driver_v5_1.py --n-start 1027 --n-end 102
 ## Scope and limits
 
 - Classical / formal mathematics only; no quantum hardware used.
-- Not a claim about open Millennium problems.
 - `#42` kills `N = 1027` (so `N_min(11) >= 1028`); it does not settle the exact `N_min(11)`.
 - Wave 33 CPU DP kills beyond 1027 are **not** Lean theorems in this repo; they are labeled CPU-exact-DP targets.
 - `#41` MED-1 (4-lane vs 8-lane pack) is disclosed and not silently equated to the CUDA path.
