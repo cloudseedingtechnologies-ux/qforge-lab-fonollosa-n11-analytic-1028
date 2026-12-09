@@ -1,0 +1,23 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_AnnealBitPackAndSubcosetCaps.lean
+elan_home=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-08T16:05:06-08:00
+print_axioms_in_file=yes
+'anneal_bitpack_refinements_and_subcoset_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M41_naive_shift9_overflows_u64_at_bit55' depends on axioms: [propext, Quot.sound]
+'mutant_M41_q257_corrupts_adjacent_8bit_lane' depends on axioms: [propext]
+compile_cmd=lake env lean rc=0 wall_s=10
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=anneal_bitpack_refinements_and_subcoset_caps L0_finset_sum_eq_val_sum L1_packRadixKey61_properties L2_packRq32_lane_isolation L3_multiset_sub_sum L3_powerset_inj L3_translate_zero L4_fiber_cap_le_two mutant_M41_naive_shift9_overflows_u64_at_bit55 mutant_M41_q257_corrupts_adjacent_8bit_lane packRadixKey61 packRq32 translateZeroEmb unpackRqLane ValidFonSet 
+export_decls_requested=15
+olean_rc=0 export_rc=0 export_bytes=31192807
+nanoda_checked_decls=6993
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-08T16:05:32-08:00

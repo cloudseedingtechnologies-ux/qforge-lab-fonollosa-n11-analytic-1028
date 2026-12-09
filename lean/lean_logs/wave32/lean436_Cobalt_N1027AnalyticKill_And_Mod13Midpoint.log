@@ -1,0 +1,22 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Cobalt_N1027AnalyticKill_And_Mod13Midpoint.lean
+elan_home=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-08T16:06:16-08:00
+print_axioms_in_file=yes
+'n1027_fonollosa_impossible_and_mod13_collision_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M42_q82_permits_82_zero_sums' depends on axioms: [propext, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=5
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=canonicalMod13List L0_finset_sum_eq_val_sum L0_zmod13_mem_canonical L0_zmod13_twelve L0_zmod13_two_seven L1_multiset_sub_sum L1_powerset_inj L1_translate_zero L2_mod13DP_eq_card L3_canonical_mod13_zero_sum_count L4_mod13_injective_impossible L5_n1027_mod13_cap_le_one mod13DP mod13Step mutant_M42_q82_permits_82_zero_sums n1027_fonollosa_impossible_and_mod13_collision_forced translateZeroEmb ValidFonSet 
+export_decls_requested=18
+olean_rc=0 export_rc=0 export_bytes=45779386
+nanoda_checked_decls=10452
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-08T16:06:32-08:00

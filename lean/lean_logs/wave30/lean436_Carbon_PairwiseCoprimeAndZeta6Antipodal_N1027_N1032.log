@@ -1,0 +1,22 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Carbon_PairwiseCoprimeAndZeta6Antipodal_N1027_N1032.lean
+elan_home=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-08T13:50:22-08:00
+print_axioms_in_file=yes
+'pairwise_coprime_and_n1032_zeta6_antipodal_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M39_drop_quotient_bound_allows_noncoprime_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=3
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=L0_finset_sum_eq_val_sum L1_multiset_sub_sum L2_validFonSet_translate_zero L3_powerset_erase_zero_sum_injOn L4_zmod_fiber_card_eq L5_general_fiber_cap L5_zero_normalized_fiber_pigeonhole L6_myNormSq_mul L6_myNormSq_one_add_zeta6_of_ne3 L6_myNormSq_prod L6_myNormSq_sum_le_card_sq L6_myNormSq_zeta6_pow L6_prod_one_add_eq_sum_powerset L6_sum_zeta6_mul_six L6_zeta6_cube L6_zeta6_five L6_zeta6_four L6_zeta6_period L6_zeta6_six L6_zeta6_sq L7_zero_normalized_zeta6_cap L7_zeta6_antipodal_cap mutant_M39_drop_quotient_bound_allows_noncoprime_diff myNormSq pairwise_coprime_and_n1032_zeta6_antipodal_law translateZeroEmb ValidFonSet zeta6 
+export_decls_requested=28
+olean_rc=0 export_rc=0 export_bytes=62275354
+nanoda_checked_decls=13487
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-08T13:50:32-08:00

@@ -1,0 +1,22 @@
+lake_dir_source=DEFAULT (file outside any lake project)
+file=/home/anthony/projects/qforge-atlas/external/antigravity-lane/gemini-carbon-brief-2026-12-04/verify_carbon/Cobalt_Mod8MultiShiftCap4_Q133.lean
+elan_home=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436
+toolchain=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/elan436/toolchains/leanprover--lean4---v4.36.0
+lean_version=Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+lake_dir=/home/anthony/projects/qforge-atlas/external/pequalnp-wave2-2026-11-24/work/siteproofs/lean
+started=2026-12-08T16:20:46-08:00
+print_axioms_in_file=yes
+'mod8_multishift_cap_le_four_q133' depends on axioms: [propext, Classical.choice, Quot.sound]
+'mutant_M43_q134_permits_c8_eq_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile_cmd=lake env lean rc=0 wall_s=18
+axiom_lines=yes
+gate=OK (no sorry; axioms subset of propext,Classical.choice,Quot.sound)
+extract_decls_info=private_skipped=0 
+export_decls=allUpTo checkAllC8Ge5 dp8Finset dp8Shifted histOf8 killsMod8Q133 L0_finset_sum_eq_val_sum L0_sum_zmod8 L0_zmod8_cases L1_multiset_sub_sum L1_powerset_inj L1_translate_zero L2_vec8_exists_max L2_vec8_ext L2_vec8_get_init L2_vec8_get_step L2_vec8_step_comm L3_dp8Finset_eq_card L3_dp8Finset_insert L3_vec8AddMul_step L4_allUpTo_spec L4_checkAllC8Ge5_true L4_kills_all_c0_ge_5 mod8_multishift_cap_le_four_q133 mutant_M43_q134_permits_c8_eq_5 translateZeroEmb ValidFonSet vec8AddMul Vec8.get vec8Init Vec8.maxVal vec8Step 
+export_decls_requested=32
+olean_rc=0 export_rc=0 export_bytes=30078479
+nanoda_checked_decls=6431
+nanoda_pos rc=0
+nanoda_neg_noClassical rc=1
+nanoda_neg_noPropext rc=1
+finished=2026-12-08T16:21:30-08:00
