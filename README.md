@@ -53,18 +53,24 @@ python3 -B tools/c36_fon11_pinned_ring_driver_v5_1.py --n-start 1027 --n-end 102
 ## Scope and limits
 
 - Classical / formal mathematics only; no quantum hardware used.
-- `#42` kills `N = 1027` (so `N_min(11) >= 1028`); it does not settle the exact `N_min(11)`.
+- `#42` kills `N = 1027` (so `N_min(11) >= 1028`); it does not settle the exact `N_min(11)`. The follow-up repo raises the Lean bound to 1038; Sitjar's paper bound (1127) is stronger than both.
 - Wave 33 CPU DP kills beyond 1027 are **not** Lean theorems in this repo; they are labeled CPU-exact-DP targets.
 - `#41` MED-1 (4-lane vs 8-lane pack) is disclosed and not silently equated to the CUDA path.
 - Comparator v3.2 writes `*.formalization.yaml` next to the chosen out JSON, not into read-only source trees.
 
+## Literature context (added 2026-12-09)
+
+- **Stronger paper bound.** P. Sitjar, "A lower bound and the cases n = 8, 9 of Fonollosa's minimum-modulus conjecture", Zenodo, 2026-11-14, [doi:10.5281/zenodo.24228247](https://doi.org/10.5281/zenodo.24228247). For n ≥ 5 it proves N ≥ 2^(n-1) + max(2n−2, ⌈(2^(n-1)−1)/(n−1)⌉). For n = 11, Prop. 3.1 gives N_min(11) ≥ 1042 and Theorem C gives **N_min(11) ≥ 1127**. This is a paper proof. It is not formalized in Lean and, as far as we know, not peer-reviewed.
+- **Conjectured value.** Fonollosa ([arXiv:2607.08366](https://arxiv.org/abs/2607.08366)) conjectures f(11) = 2040. The super-increasing set gives the matching upper bound. Minimality is an open conjecture.
+- **What this repo adds.** Our contribution is a **machine-checked** lower bound: Lean 4.36 plus the independent `nanoda_bin` kernel, standard axioms only. The bound proved here is **weaker** than Sitjar's paper bound. The per-modulus "open" values below 1127 are open only for this Lean chain, not in the literature.
+
 ## Related repos
 
 - [qforge-lab-c35-grand-closure-coset-lse-700k](https://github.com/cloudseedingtechnologies-ux/qforge-lab-c35-grand-closure-coset-lse-700k) — C35 700k Coset-LSE closure (this flagship live-silicon pack)
-- [qforge-lab-fonollosa-n11-analytic-1028](https://github.com/cloudseedingtechnologies-ux/qforge-lab-fonollosa-n11-analytic-1028) — Lean `N_min(11) >= 1028` + mod-8 cap
+- [qforge-lab-fonollosa-n11-analytic-1038-lean50](https://github.com/cloudseedingtechnologies-ux/qforge-lab-fonollosa-n11-analytic-1038-lean50) — follow-up: proofs `#44..#50`, Lean `N_min(11) >= 1038`, 50/50 dual-kernel vault
 - [qforge-lab-nonabelian-2bga-w8-sl2f8-z127](https://github.com/cloudseedingtechnologies-ux/qforge-lab-nonabelian-2bga-w8-sl2f8-z127) — EXACT `d >= 20` on `[[762,30]]` and related 2BGA bounds
 - [qforge-lab-zerospill-sm86-gpu-engines](https://github.com/cloudseedingtechnologies-ux/qforge-lab-zerospill-sm86-gpu-engines) — zero-spill sm_86 decoder engines
-- [qforge-lab-carbon-lean-c34prep](https://github.com/cloudseedingtechnologies-ux/qforge-lab-carbon-lean-c34prep) — Carbon Lean formalization ledger
+- [qforge-lab-carbon-lean-c34prep](https://github.com/cloudseedingtechnologies-ux/qforge-lab-carbon-lean-c34prep) — Carbon/Cobalt Lean 4.36 dual-kernel proof suite (#1–#50)
 - [qforge-lab-fonollosa-n10-closure-1016](https://github.com/cloudseedingtechnologies-ux/qforge-lab-fonollosa-n10-closure-1016) — Fonollosa `N_min(10)=1016` conditional settlement
 - [qforge-lab-bb-codes](https://github.com/cloudseedingtechnologies-ux/qforge-lab-bb-codes) / [qforge-lab-bb-circuits](https://github.com/cloudseedingtechnologies-ux/qforge-lab-bb-circuits) — bivariate-bicycle audit tooling
 - [qforge-lab-starlight-30q-frobenius-v164](https://github.com/cloudseedingtechnologies-ux/qforge-lab-starlight-30q-frobenius-v164) — classical <=30q Frobenius + V164 post-processing
